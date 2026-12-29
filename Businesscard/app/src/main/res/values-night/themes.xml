@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+  <!-- Base application theme. -->
+
+        <color name="bg_profile">#640B66</color>
+        <color name="text_name">#CBA9D3</color>
+        <color name="text_title">#FFFFFF</color>
+        <color name="text_info">#CBA9D3</color>
+
+
+</resources>

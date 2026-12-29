@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_quadrant">#F5F5F5</color>
+    <color name="text_color">#000000</color>
+    <color name="quadrant_1">#E0B8A7</color>
+    <color name="quadrant_2">#D3A190</color>
+    <color name="quadrant_3">#D3A190</color>
+    <color name="quadrant_4">#E0B8A7</color>
+    <color name="white">#4E342E</color>
+</resources>
